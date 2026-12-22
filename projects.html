@@ -361,26 +361,25 @@
 								<h2 class="project-title">CrePI – Credit Score Predictor</h2>
 								<span class="project-badge">Web App</span>
 							</div>
-							<p class="project-description">A full-stack machine learning web application that predicts credit scores with 90% accuracy using logistic regression. The application provides users with credit-building strategies and visualizes predictions through interactive dashboards.</p>
+							<p class="project-description">A web app that turns your payment history into a credit score, explains every point, and shows how to raise it. The score comes from a logistic regression, trained and tested on 30,000 real credit card records.</p>
 							
 							<div class="project-content">
 								<div class="project-features">
 									<h3>Key Features</h3>
 									<ul>
-										<li>90% accurate credit score predictions using scikit-learn</li>
-										<li>Interactive dashboards for visualizing predictions</li>
-										<li>Personalized credit-building recommendations</li>
-										<li>Real-time data processing and analysis</li>
+										<li>0.73 ROC-AUC and 82% accuracy on 6,000 people the model had never seen (78% baseline)</li>
+										<li>Shows how many points each habit costs you</li>
+										<li>Personal tips, with the points each fix is worth</li>
+										<li>Leaves out sex, age, education and marital status on purpose</li>
 									</ul>
 								</div>
 								<div class="project-tech">
 									<h3>Tech Stack</h3>
 									<ul>
-										<li>React</li>
-										<li>PostgreSQL</li>
 										<li>Python (scikit-learn)</li>
-										<li>AWS EC2</li>
 										<li>FastAPI</li>
+										<li>React</li>
+										<li>AWS EC2 (first version)</li>
 									</ul>
 								</div>
 							</div>
@@ -391,26 +390,27 @@
 								<h2 class="project-title">Intelligent Agent Escalation Platform</h2>
 								<span class="project-badge">AI Platform</span>
 							</div>
-							<p class="project-description">A sophisticated AI-powered customer support system that leverages OpenAI's GPT-4 to automate first-level customer interactions. The platform significantly reduces call resolution time while maintaining high-quality service.</p>
+							<p class="project-description">An AI phone receptionist for a hair salon that knows when to ask a person. If the salon's saved answers don't cover a question, it goes to a supervisor's live dashboard, and the caller hears the answer during the same call.</p>
 							
 							<div class="project-content">
 								<div class="project-features">
 									<h3>Key Features</h3>
 									<ul>
-										<li>45% reduction in average call resolution time</li>
-										<li>Real-time AI-powered customer support</li>
-										<li>Dynamic updates and escalations using Firebase</li>
-										<li>Advanced LLM-based agent architecture</li>
+										<li>Finds the right saved answer in the top 5 for 90% of 120 test questions (58% with keyword search)</li>
+										<li>Got every supervisor answer to the right caller in a simulation of 100 calls at once</li>
+										<li>Saves each supervisor's answer for the next caller</li>
+										<li>Live dashboard for supervisors</li>
 									</ul>
 								</div>
 								<div class="project-tech">
 									<h3>Tech Stack</h3>
 									<ul>
-										<li>React</li>
 										<li>Python</li>
 										<li>OpenAI API</li>
+										<li>LiveKit</li>
+										<li>FastAPI</li>
+										<li>React</li>
 										<li>Firebase</li>
-										<li>Livekit</li>
 									</ul>
 								</div>
 							</div>
